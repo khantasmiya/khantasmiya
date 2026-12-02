@@ -38,5 +38,4 @@ I am a Data Science undergraduate interested in using data and programming to un
 
 - **Email:** khantass63@gmail.com
 - **LinkedIn:** [Khan Tasmiya](https://www.linkedin.com/in/khan-tasmiya-sidum14/)
-- **Resume:** [View my Resume](https://flowcv.com/resume/jroe3ge78spe)
 - **GitHub:** [@khantasmiya](https://github.com/khantasmiya)
